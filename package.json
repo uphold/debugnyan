@@ -39,6 +39,7 @@
     "debug": "^4.4.0"
   },
   "devDependencies": {
+    "@uphold/github-changelog-generator": "^4.0.2",
     "eslint": "~9.23.0",
     "eslint-config-uphold": "^6.4.1",
     "prettier": "^3.5.3",
