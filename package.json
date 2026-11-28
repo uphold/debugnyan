@@ -43,7 +43,7 @@
     "eslint": "~9.23.0",
     "eslint-config-uphold": "^6.4.1",
     "prettier": "^3.5.3",
-    "release-it": "^19.0.1"
+    "release-it": "^21.2.0"
   },
   "engines": {
     "node": ">=18"
